@@ -15,5 +15,7 @@ A collection of tools to easily generate assets such as launcher icons for your 
 ### Android Studio
 Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
 
-
 Surces Java da https://gist.github.com/udacityandroid
+
+Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
+
