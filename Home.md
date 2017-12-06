@@ -12,5 +12,5 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 
 ## Erros ## 
-###Android Studio###
+### Android Studio
 Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
