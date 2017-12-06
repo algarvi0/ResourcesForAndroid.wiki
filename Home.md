@@ -9,6 +9,9 @@ A collection of tools to easily generate assets such as launcher icons for your 
 ## HELP LINKS
 
 * [How to use ScroollView in Android ?](https://stackoverflow.com/questions/6674341/how-to-use-scrollview-in-android)
+* [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
+
+
 
 ## Erros ## 
 Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
