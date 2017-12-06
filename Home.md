@@ -10,3 +10,5 @@ A collection of tools to easily generate assets such as launcher icons for your 
 
 * [How to use ScroollView in Android ?](https://stackoverflow.com/questions/6674341/how-to-use-scrollview-in-android)
 
+## Erros ## 
+Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
