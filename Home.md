@@ -11,17 +11,14 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 * Source - https://gist.github.com/udacityandroid
+* Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
+* Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
+* Surces Java da https://gist.github.com/udacityandroid
+* Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
 
-Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
-
-
-Try adding material icons to the left of your TextViews.
-https://materialdesignicons.com/
 ## Erros ## 
+
 ### Android Studio
-Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
+* Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
 
-Surces Java da https://gist.github.com/udacityandroid
-
-Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
 
