@@ -2,7 +2,6 @@
 
 ## Online Tools
 [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
-
 A collection of tools to easily generate assets such as launcher icons for your Android app.
 
 ## HELP LINKS
@@ -15,7 +14,7 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * Surces Java da https://gist.github.com/udacityandroid
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
-
+* Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
 ## Erros ## 
 
 ### Android Studio
