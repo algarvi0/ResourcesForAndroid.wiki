@@ -19,5 +19,6 @@ A collection of tools to easily generate assets such as launcher icons for your 
 
 ### Android Studio
 * Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
+* Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
 
 
