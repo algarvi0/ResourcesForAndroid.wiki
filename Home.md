@@ -14,6 +14,7 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * Source - https://gist.github.com/udacityandroid
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
+* https://www.materialpalette.com
 
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
