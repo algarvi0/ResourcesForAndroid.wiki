@@ -11,9 +11,12 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
 * Activities - http://android-er.blogspot.pt/2011/09/onsaveinstancestate-and.html
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
-* Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
+
 * Source - https://gist.github.com/udacityandroid
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
+
+## DESIGN
+* Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * https://www.materialpalette.com
 
 ### Using Values ###
