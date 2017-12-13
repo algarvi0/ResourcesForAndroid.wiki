@@ -20,8 +20,6 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Material Design Palete - https://www.materialpalette.com
 * Difference between gravity and layout_gravity on Android - https://stackoverflow.com/questions/3482742/difference-between-gravity-and-layout-gravity-on-android
 
-
-
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
 * Sources Java da https://gist.github.com/udacityandroid
@@ -36,3 +34,5 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
 
 
+## USEFUL WEBSITES
+* https://androidexample.com/
