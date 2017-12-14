@@ -15,12 +15,12 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
 
 ## DESIGN
-###TEXT VIEWS
+### TEXT VIEWS
 * Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * Difference between gravity and layout_gravity on Android - https://stackoverflow.com/questions/3482742/difference-between-gravity-and-layout-gravity-on-android
 * How to customize different buttons in Android - http://mrbool.com/how-to-customize-different-buttons-in-android/27747
 
-###MATERIAL DESIGN
+### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 
