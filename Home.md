@@ -20,6 +20,8 @@ A collection of tools to easily generate assets such as launcher icons for your 
 * Difference between gravity and layout_gravity on Android - https://stackoverflow.com/questions/3482742/difference-between-gravity-and-layout-gravity-on-android
 * How to customize different buttons in Android - http://mrbool.com/how-to-customize-different-buttons-in-android/27747
 
+The Activity Lifecycle - Saving and restoring activity state - https://developer.android.com/guide/components/activities/activity-lifecycle.html#saras
+
 ### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
