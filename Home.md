@@ -23,6 +23,7 @@ A collection of tools to easily generate assets such as launcher icons for your 
 ### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
+* https://material.io/color/
 
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
