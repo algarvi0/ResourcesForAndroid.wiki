@@ -45,3 +45,5 @@ The Activity Lifecycle - Saving and restoring activity state - https://developer
 * https://androidexample.com/
 * http://abhiandroid.com/programming/
 * Android Timmer - https://examples.javacodegeeks.com/android/core/os/handler/android-timer-example/
+
+https://guides.codepath.com/android/
