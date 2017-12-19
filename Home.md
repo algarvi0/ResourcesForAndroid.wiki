@@ -1,7 +1,9 @@
 # Welcome to the ResourcesForAndroid wiki!
 
-##BASE ##
+## BASE
 https://developer.android.com/develop/index.html
+
+https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 
 ## Online Tools
 [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
