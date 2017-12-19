@@ -30,6 +30,7 @@ The Activity Lifecycle - Saving and restoring activity state - https://developer
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
 * Sources Java da https://gist.github.com/udacityandroid
+* Buttons - https://stackoverflow.com/questions/26519979/coloring-buttons-in-android-with-material-design-and-appcompat
 
 ### JAVA ###
 * Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
@@ -40,10 +41,8 @@ The Activity Lifecycle - Saving and restoring activity state - https://developer
 * Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
 * Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
 
-
 ## USEFUL WEBSITES
 * https://androidexample.com/
 * http://abhiandroid.com/programming/
 * Android Timmer - https://examples.javacodegeeks.com/android/core/os/handler/android-timer-example/
-
-https://guides.codepath.com/android/
+* https://guides.codepath.com/android/
