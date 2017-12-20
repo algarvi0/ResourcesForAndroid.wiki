@@ -50,6 +50,8 @@ The Activity Lifecycle - Saving and restoring activity state - https://developer
 ### Android Studio
 * Erros no GITHUB - https://stackoverflow.com/questions/30662453/android-studio-unable-to-connect-to-github-via-proxy
 * Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
+* https://stackoverflow.com/questions/3656371/dynamic-string-using-string-xml/3656409#3656409
+
 
 ## USEFUL WEBSITES
 * https://androidexample.com/
