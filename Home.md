@@ -25,17 +25,19 @@ Android Buttons Maker - http://angrytools.com/android/
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
 
 ## DESIGN
+
 ### TEXT VIEWS
 * Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * Difference between gravity and layout_gravity on Android - https://stackoverflow.com/questions/3482742/difference-between-gravity-and-layout-gravity-on-android
 * How to customize different buttons in Android - http://mrbool.com/how-to-customize-different-buttons-in-android/27747
-
-The Activity Lifecycle - Saving and restoring activity state - https://developer.android.com/guide/components/activities/activity-lifecycle.html#saras
-
+* The Activity Lifecycle - Saving and restoring activity state - https://developer.android.com/guide/components/activities/activity-lifecycle.html#saras
+* https://stackoverflow.com/questions/5756136/how-to-hide-a-view-programmatically
 ### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * https://material.io/color/
+
+
 
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
@@ -59,3 +61,5 @@ The Activity Lifecycle - Saving and restoring activity state - https://developer
 * Android Timmer - https://examples.javacodegeeks.com/android/core/os/handler/android-timer-example/
 * https://guides.codepath.com/android/
 * http://stacktips.com/topics/tutorials/android
+
+
