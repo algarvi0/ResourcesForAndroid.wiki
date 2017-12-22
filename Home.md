@@ -37,7 +37,8 @@ Android Buttons Maker - http://angrytools.com/android/
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * https://material.io/color/
 
-
+## ScrollView
+https://guides.codepath.com/android/Working-with-the-ScrollView
 
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
@@ -63,3 +64,8 @@ Android Buttons Maker - http://angrytools.com/android/
 * http://stacktips.com/topics/tutorials/android
 
 
+
+
+## JAVA
+
+http://www.tutorialspoint.com/java/java_basic_operators.htm
