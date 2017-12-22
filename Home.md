@@ -47,6 +47,8 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 
 ### JAVA ###
 * Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
+* Basic Operators - http://www.tutorialspoint.com/java/java_basic_operators.htm
+
 
 ## Erros ## 
 
@@ -68,4 +70,3 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 
 ## JAVA
 
-http://www.tutorialspoint.com/java/java_basic_operators.htm
