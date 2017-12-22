@@ -1,9 +1,8 @@
 # Welcome to the ResourcesForAndroid wiki!
 
 ## BASE
-https://developer.android.com/develop/index.html
-
-https://developer.android.com/guide/topics/ui/notifiers/toasts.html
+* https://developer.android.com/develop/index.html
+* https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 
 ## Online Tools
 [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
@@ -64,8 +63,7 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * Android Timmer - https://examples.javacodegeeks.com/android/core/os/handler/android-timer-example/
 * https://guides.codepath.com/android/
 * http://stacktips.com/topics/tutorials/android
-
-
+*https://techbeacon.com/ultimate-android-development-guide-50-beginner-expert-resources
 
 
 ## JAVA
