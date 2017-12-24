@@ -35,7 +35,7 @@ Android Buttons Maker - http://angrytools.com/android/
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * Palletes - https://material.io/color/
-
+* https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
 
 ## ScrollView
 https://guides.codepath.com/android/Working-with-the-ScrollView
@@ -68,4 +68,5 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 
 
 ## JAVA
+
 
