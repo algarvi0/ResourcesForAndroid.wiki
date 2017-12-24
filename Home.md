@@ -22,6 +22,8 @@ Android Buttons Maker - http://angrytools.com/android/
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 * Source - https://gist.github.com/udacityandroid
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
+https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-string-xml-eclipse-android/14091780#14091780
+
 
 ## DESIGN
 
