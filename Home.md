@@ -1,6 +1,6 @@
 # Welcome to the ResourcesForAndroid wiki!
 
-## BASE
+## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
 * https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 
@@ -13,16 +13,18 @@ Android Buttons Maker - http://angrytools.com/android/
 # HELP LINKS
 
 ## VIEWS 
-### ScroolView: 
+### ScrolView: 
 * [How to use ScroollView in Android ?](https://stackoverflow.com/questions/6674341/how-to-use-scrollview-in-android)
 * http://stacktips.com/tutorials/android/android-scrollview-example
 
 * [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
 * Activities - http://android-er.blogspot.pt/2011/09/onsaveinstancestate-and.html
+* Saving Android Activity state using Save Instance State - https://stackoverflow.com/questions/151777/saving-android-activity-state-using-save-instance-state/151940#151940
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 * Source - https://gist.github.com/udacityandroid
 * Common Android Views Cheat Sheet - https://drive.google.com/file/d/0B5XIkMkayHgRMVljUVIyZzNmQUU/view 
 https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-string-xml-eclipse-android/14091780#14091780
+* How can I get the current screen orientation? - https://stackoverflow.com/questions/3663665/how-can-i-get-the-current-screen-orientation/28910214#28910214
 
 
 ## DESIGN
