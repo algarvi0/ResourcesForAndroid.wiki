@@ -38,6 +38,8 @@ https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-st
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * Palletes - https://material.io/color/
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
+* Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
+
 
 ## ScrollView
 https://guides.codepath.com/android/Working-with-the-ScrollView
