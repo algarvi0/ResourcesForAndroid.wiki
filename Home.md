@@ -16,7 +16,6 @@ Android Buttons Maker - http://angrytools.com/android/
 ### ScrolView: 
 * [How to use ScroollView in Android ?](https://stackoverflow.com/questions/6674341/how-to-use-scrollview-in-android)
 * http://stacktips.com/tutorials/android/android-scrollview-example
-
 * [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
 * Activities - http://android-er.blogspot.pt/2011/09/onsaveinstancestate-and.html
 * Saving Android Activity state using Save Instance State - https://stackoverflow.com/questions/151777/saving-android-activity-state-using-save-instance-state/151940#151940
@@ -42,6 +41,8 @@ https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-st
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
 * Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
 
+##Strings:
+Android: How do I get string from resources using its name? - https://stackoverflow.com/questions/7493287/android-how-do-i-get-string-from-resources-using-its-name/7493367#7493367
 
 ## ScrollView
 https://guides.codepath.com/android/Working-with-the-ScrollView
