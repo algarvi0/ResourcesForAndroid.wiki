@@ -71,9 +71,9 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * Android Timmer - https://examples.javacodegeeks.com/android/core/os/handler/android-timer-example/
 * https://guides.codepath.com/android/
 * http://stacktips.com/topics/tutorials/android
-*https://techbeacon.com/ultimate-android-development-guide-50-beginner-expert-resources
+* https://techbeacon.com/ultimate-android-development-guide-50-beginner-expert-resources
+* https://www.thiengo.com.br/android
 
 
-## JAVA
 
 
