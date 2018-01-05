@@ -74,6 +74,8 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * https://techbeacon.com/ultimate-android-development-guide-50-beginner-expert-resources
 * https://www.thiengo.com.br/android
 
+* http://androidweekly.net/
+* https://www.uplabs.com/android - Daily Android resources for designers
 
 
 
