@@ -3,6 +3,7 @@
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
 * https://developer.android.com/guide/topics/ui/notifiers/toasts.html
+* https://github.com/googlesamples - 
 
 ## Online Tools
 [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
