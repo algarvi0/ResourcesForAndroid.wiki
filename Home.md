@@ -5,6 +5,7 @@
 * https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * https://github.com/googlesamples - 
 
+
 ## Online Tools
 [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
 A collection of tools to easily generate assets such as launcher icons for your Android app.
@@ -70,6 +71,8 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
 * https://stackoverflow.com/questions/3656371/dynamic-string-using-string-xml/3656409#3656409
 
+## INTENTS - 
+Intents comuns - https://developer.android.com/guide/components/intents-common.html?utm_source=udacity&utm_medium=course&utm_campaign=android_basics
 
 ## USEFUL WEBSITES
 * https://androidexample.com/
