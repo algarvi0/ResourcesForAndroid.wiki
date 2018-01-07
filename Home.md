@@ -53,6 +53,11 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * Sources Java da https://gist.github.com/udacityandroid
 * Buttons - https://stackoverflow.com/questions/26519979/coloring-buttons-in-android-with-material-design-and-appcompat
 
+## Toasts - Mensagens de Aviso ao user
+
+https://developer.android.com/guide/topics/ui/notifiers/toasts.html
+
+
 ### JAVA ###
 * Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
 * Basic Operators - http://www.tutorialspoint.com/java/java_basic_operators.htm
@@ -74,7 +79,6 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * http://stacktips.com/topics/tutorials/android
 * https://techbeacon.com/ultimate-android-development-guide-50-beginner-expert-resources
 * https://www.thiengo.com.br/android
-
 * http://androidweekly.net/
 * https://www.uplabs.com/android - Daily Android resources for designers
 
