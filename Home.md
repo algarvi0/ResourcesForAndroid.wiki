@@ -57,7 +57,7 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
 * Basic Operators - http://www.tutorialspoint.com/java/java_basic_operators.htm
 * https://www.javatpoint.com/access-modifiers
-
+* Equality, Relational, and Conditional Operators - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html
 ## Erros ## 
 
 ### Android Studio
