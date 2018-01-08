@@ -41,6 +41,9 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 ### Strings:
 Android: How do I get string from resources using its name? - https://stackoverflow.com/questions/7493287/android-how-do-i-get-string-from-resources-using-its-name/7493367#7493367
 
+* Java String.equals versus == [duplicate] - https://stackoverflow.com/questions/767372/java-string-equals-versus
+
+
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
 * Sources Java da https://gist.github.com/udacityandroid
