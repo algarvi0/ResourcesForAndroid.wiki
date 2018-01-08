@@ -1,1 +1,1 @@
-*Android: Get checked checkbox values - https://stackoverflow.com/questions/9411540/android-get-checked-checkbox-values
+* Android: Get checked checkbox values - https://stackoverflow.com/questions/9411540/android-get-checked-checkbox-values
