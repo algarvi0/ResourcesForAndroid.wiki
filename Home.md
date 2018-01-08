@@ -27,28 +27,27 @@ Android Buttons Maker - http://angrytools.com/android/
 https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-string-xml-eclipse-android/14091780#14091780
 * How can I get the current screen orientation? - https://stackoverflow.com/questions/3663665/how-can-i-get-the-current-screen-orientation/28910214#28910214
 
-
 ## DESIGN
-
 ### TEXT VIEWS
 * Try adding material icons to the left of your TextViews. https://materialdesignicons.com/
 * Difference between gravity and layout_gravity on Android - https://stackoverflow.com/questions/3482742/difference-between-gravity-and-layout-gravity-on-android
 * How to customize different buttons in Android - http://mrbool.com/how-to-customize-different-buttons-in-android/27747
 * The Activity Lifecycle - Saving and restoring activity state - https://developer.android.com/guide/components/activities/activity-lifecycle.html#saras
 * https://stackoverflow.com/questions/5756136/how-to-hide-a-view-programmatically
+
+## ScrollView
+https://guides.codepath.com/android/Working-with-the-ScrollView
+
 ### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * Palletes - https://material.io/color/
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
 * Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
-
 * Android SP vs DP - https://medium.com/@rayacevedo45/android-sp-vs-dp-ca50ad53162d
-##Strings:
-Android: How do I get string from resources using its name? - https://stackoverflow.com/questions/7493287/android-how-do-i-get-string-from-resources-using-its-name/7493367#7493367
 
-## ScrollView
-https://guides.codepath.com/android/Working-with-the-ScrollView
+###Strings:
+Android: How do I get string from resources using its name? - https://stackoverflow.com/questions/7493287/android-how-do-i-get-string-from-resources-using-its-name/7493367#7493367
 
 ### Using Values ###
 * Store your dimensions and text sizes in dimens.xml for better code readability and reuse. https://programthat.wordpress.com/2013/04/30/how-to-set-up-a-dimensions-xml-file/
@@ -56,15 +55,14 @@ https://guides.codepath.com/android/Working-with-the-ScrollView
 * Buttons - https://stackoverflow.com/questions/26519979/coloring-buttons-in-android-with-material-design-and-appcompat
 
 ## Toasts - Mensagens de Aviso ao user
-
 https://developer.android.com/guide/topics/ui/notifiers/toasts.html
-
 
 ### JAVA ###
 * Assignment, Arithmetic, and Unary Operators in Java - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op1.html
 * Basic Operators - http://www.tutorialspoint.com/java/java_basic_operators.htm
 * https://www.javatpoint.com/access-modifiers
 * Equality, Relational, and Conditional Operators - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op2.html
+
 ## Erros ## 
 
 ### Android Studio
@@ -72,8 +70,8 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * Debug App in Android Studio - https://developer.android.com/studio/debug/index.html
 * https://stackoverflow.com/questions/3656371/dynamic-string-using-string-xml/3656409#3656409
 
-## INTENTS - 
-Intents comuns - https://developer.android.com/guide/components/intents-common.html?utm_source=udacity&utm_medium=course&utm_campaign=android_basics
+## INTENTS
+* Intents comuns - https://developer.android.com/guide/components/intents-common.html?utm_source=udacity&utm_medium=course&utm_campaign=android_basics
 
 ## USEFUL WEBSITES
 * https://androidexample.com/
@@ -85,6 +83,3 @@ Intents comuns - https://developer.android.com/guide/components/intents-common.h
 * https://www.thiengo.com.br/android
 * http://androidweekly.net/
 * https://www.uplabs.com/android - Daily Android resources for designers
-
-
-
