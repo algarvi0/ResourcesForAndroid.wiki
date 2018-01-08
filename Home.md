@@ -38,14 +38,6 @@ https://stackoverflow.com/questions/14091760/how-to-make-a-new-line-or-tab-in-st
 ## ScrollView
 https://guides.codepath.com/android/Working-with-the-ScrollView
 
-### MATERIAL DESIGN
-* Material Design Palete - https://www.materialpalette.com
-* http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
-* Palletes - https://material.io/color/
-* https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
-* Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
-* Android SP vs DP - https://medium.com/@rayacevedo45/android-sp-vs-dp-ca50ad53162d
-
 ### Strings:
 Android: How do I get string from resources using its name? - https://stackoverflow.com/questions/7493287/android-how-do-i-get-string-from-resources-using-its-name/7493367#7493367
 
