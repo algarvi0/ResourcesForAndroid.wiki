@@ -1,4 +1,3 @@
-### MATERIAL DESIGN
 * Material Design Palete - https://www.materialpalette.com
 * http://mcg.mbitson.com/#!?mcgpalette0=%23e69138
 * Palletes - https://material.io/color/
