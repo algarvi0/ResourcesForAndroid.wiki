@@ -80,3 +80,4 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * https://www.uplabs.com/android - Daily Android resources for designers
 
 
+Android User Interface Design: EditText Controls - https://code.tutsplus.com/tutorials/android-user-interface-design-edittext-controls--mobile-7183
