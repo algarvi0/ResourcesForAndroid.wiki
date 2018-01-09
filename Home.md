@@ -78,3 +78,5 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * https://www.thiengo.com.br/android
 * http://androidweekly.net/
 * https://www.uplabs.com/android - Daily Android resources for designers
+
+
