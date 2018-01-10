@@ -81,3 +81,6 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 
 
 Android User Interface Design: EditText Controls - https://code.tutsplus.com/tutorials/android-user-interface-design-edittext-controls--mobile-7183
+
+
+* Google AdMob: Monetizando seu aplicativo Android - https://www.devmedia.com.br/google-admob-monetizando-seu-aplicativo-android/30934
