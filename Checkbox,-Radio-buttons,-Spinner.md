@@ -3,3 +3,5 @@
 * How to change a Spinner text size, color or overall style - http://www.broculos.net/2013/09/how-to-change-spinner-text-size-color.html#.WlPu6N9gLRZ
 
 * RadioGroup with two columns which have ten RadioButtons - https://stackoverflow.com/questions/10425569/radiogroup-with-two-columns-which-have-ten-radiobuttons
+
+* How to make a round button ? - https://stackoverflow.com/questions/10266595/how-to-make-a-round-button/10267166#10267166
