@@ -1,5 +1,8 @@
 # Welcome to the ResourcesForAndroid wiki!
 
+## MAIN WIKI - ANDROID GUIDES
+* https://github.com/codepath/android_guides/wiki
+
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
 * https://developer.android.com/guide/topics/ui/notifiers/toasts.html
