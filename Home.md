@@ -5,6 +5,8 @@
 * http://www.java2s.com/Code/Android/CatalogAndroid.htm
 * https://www.android-examples.com/category/android-examples-tutorials/
 
+http://www.java2s.com/Code/Android/UI/EditTextfocuseventlistener.htm
+
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
 * https://developer.android.com/guide/topics/ui/notifiers/toasts.html
