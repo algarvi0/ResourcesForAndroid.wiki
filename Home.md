@@ -2,6 +2,7 @@
 
 ## MAIN WIKI - ANDROID GUIDES
 * https://github.com/codepath/android_guides/wiki
+* http://www.java2s.com/Code/Android/CatalogAndroid.htm
 
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
