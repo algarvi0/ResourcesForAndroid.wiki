@@ -27,6 +27,10 @@ Android Buttons Maker - http://angrytools.com/android/
 * http://stacktips.com/tutorials/android/android-scrollview-example
 * [How can i use a View node in Android XML layout file ?](https://stackoverflow.com/questions/32766869/how-could-i-use-a-view-node-in-android-xml-layout-file)
 * Activities - http://android-er.blogspot.pt/2011/09/onsaveinstancestate-and.html
+
+http://code.hootsuite.com/orientation-changes-on-android/
+
+
 * Saving Android Activity state using Save Instance State - https://stackoverflow.com/questions/151777/saving-android-activity-state-using-save-instance-state/151940#151940
 * [The Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle.html)
 * Source - https://gist.github.com/udacityandroid
