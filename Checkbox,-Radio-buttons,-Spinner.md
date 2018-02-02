@@ -3,3 +3,7 @@
 * RadioGroup with two columns which have ten RadioButtons - https://stackoverflow.com/questions/10425569/radiogroup-with-two-columns-which-have-ten-radiobuttons
 * How to make a round button ? - https://stackoverflow.com/questions/10266595/how-to-make-a-round-button/10267166#10267166
 * Best way to implement View.OnClickListener in android - https://stackoverflow.com/questions/30082892/best-way-to-implement-view-onclicklistener-in-android
+
+* How to save the state of radio buttons - https://stackoverflow.com/questions/11482111/how-to-save-the-state-of-radio-buttons
+
+
