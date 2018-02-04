@@ -91,8 +91,10 @@ https://developer.android.com/guide/topics/ui/notifiers/toasts.html
 * https://www.uplabs.com/android - Daily Android resources for designers
 https://www.concretepage.com/android/
 
+* Android User Interface Design: EditText Controls - https://code.tutsplus.com/tutorials/android-user-interface-design-edittext-controls--mobile-7183
 
-Android User Interface Design: EditText Controls - https://code.tutsplus.com/tutorials/android-user-interface-design-edittext-controls--mobile-7183
+* Screen Orientation Change – Saving Focus - http://onegullibull.com/WP-OneGulliBull/?p=252
+
 
 
 * Google AdMob: Monetizando seu aplicativo Android - https://www.devmedia.com.br/google-admob-monetizando-seu-aplicativo-android/30934
