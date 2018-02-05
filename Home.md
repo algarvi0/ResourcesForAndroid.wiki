@@ -95,6 +95,6 @@ https://www.concretepage.com/android/
 
 * Screen Orientation Change – Saving Focus - http://onegullibull.com/WP-OneGulliBull/?p=252
 
-
-
 * Google AdMob: Monetizando seu aplicativo Android - https://www.devmedia.com.br/google-admob-monetizando-seu-aplicativo-android/30934
+
+https://medium.com/@mmbialas/50-android-studio-tips-tricks-resources-you-should-be-familiar-with-as-an-android-developer-af86e7cf56d2
