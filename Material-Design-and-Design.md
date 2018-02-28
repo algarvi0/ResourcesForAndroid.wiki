@@ -13,3 +13,7 @@
 ## TEXT AND IMAGES
 * https://stackoverflow.com/questions/2025282/what-is-the-difference-between-px-dip-dp-and-sp
 * Android SP vs DP - https://medium.com/@rayacevedo45/android-sp-vs-dp-ca50ad53162d
+
+
+LISTA DE RECURSOS IMAGENS
+https://classroom.udacity.com/nanodegrees/nd803/parts/69f595db-7c10-406e-8fec-1938513ed829/modules/feea8b17-3386-4842-b959-94c40d920436/lessons/eda58181-c0ef-46de-97b0-df813a66e88e/concepts/a61b0007-dbed-4b32-8f70-724a1dac7e77
