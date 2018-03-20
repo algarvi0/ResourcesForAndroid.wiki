@@ -3,6 +3,7 @@
 * Palletes - https://material.io/color/
 * Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
+* Styles and Themes - https://www.tutorialspoint.com/android/android_styles_and_themes.htm
 
 
 
