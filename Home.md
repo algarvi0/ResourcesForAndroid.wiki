@@ -4,8 +4,10 @@
 * https://github.com/codepath/android_guides/wiki
 * http://www.java2s.com/Code/Android/CatalogAndroid.htm
 * https://www.android-examples.com/category/android-examples-tutorials/
+* http://www.java2s.com/Code/Android/UI/EditTextfocuseventlistener.htm
 
-http://www.java2s.com/Code/Android/UI/EditTextfocuseventlistener.htm
+## LIVROS
+* Interface in java with example programs - https://beginnersbook.com/2013/05/java-interface/
 
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
