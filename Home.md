@@ -8,6 +8,7 @@
 
 ## LIVROS
 * Interface in java with example programs - https://beginnersbook.com/2013/05/java-interface/
+* Lesson: Interfaces and Inheritance - https://docs.oracle.com/javase/tutorial/java/IandI/index.html
 
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
