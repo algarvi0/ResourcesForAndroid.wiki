@@ -3,3 +3,5 @@ Example "Explicit Intent":https://developer.android.com/guide/components/intents
 Example "Implicit Intent":https://developer.android.com/guide/components/intents-filters#ExampleSend
 How to create an implicit intent to "play a music or video file":https://developer.android.com/guide/components/intents-common#Music
 How to create an implicit intent to "send an SMS or MMS message":https://developer.android.com/guide/components/intents-common#Messaging
+
+"Input Events":https://developer.android.com/guide/topics/ui/ui-events
