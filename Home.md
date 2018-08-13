@@ -6,9 +6,10 @@
 * https://www.android-examples.com/category/android-examples-tutorials/
 * http://www.java2s.com/Code/Android/UI/EditTextfocuseventlistener.htm
 
-## LIVROS
+## LIVROS/SITES DE AJUDA
 * Interface in java with example programs - https://beginnersbook.com/2013/05/java-interface/
 * Lesson: Interfaces and Inheritance - https://docs.oracle.com/javase/tutorial/java/IandI/index.html
+* ArrayList in java with example programs – Collections Framework - https://beginnersbook.com/2013/12/java-arraylist/
 
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
