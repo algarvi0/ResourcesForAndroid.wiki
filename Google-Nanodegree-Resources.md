@@ -1,0 +1,1 @@
+Android-Project-from-Scratch-Guide - https://github.com/AndroidDevScholarship/Android-Project-from-Scratch-Guide
