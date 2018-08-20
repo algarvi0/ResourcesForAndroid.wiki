@@ -10,6 +10,7 @@
 * Interface in java with example programs - https://beginnersbook.com/2013/05/java-interface/
 * Lesson: Interfaces and Inheritance - https://docs.oracle.com/javase/tutorial/java/IandI/index.html
 * ArrayList in java with example programs – Collections Framework - https://beginnersbook.com/2013/12/java-arraylist/
+* Definitive resource list for web developers - https://bycorsanchez.github.io/resources/
 
 * Java Helps - https://www.javahelps.com/2015/02/android-drawable-importer.html
 
