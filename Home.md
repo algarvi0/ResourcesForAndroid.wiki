@@ -13,6 +13,7 @@
 * Definitive resource list for web developers - https://bycorsanchez.github.io/resources/
 * Java Helps - https://www.javahelps.com/2015/02/android-drawable-importer.html
 * Code Helps - https://code.tutsplus.com/categories/android-sdk
+* Google Samples - https://github.com/googlesamples/
 
 ## ANDROID DEVELOPER WEBSITE
 * https://developer.android.com/develop/index.html
