@@ -5,6 +5,7 @@
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
 * Styles and Themes - https://www.tutorialspoint.com/android/android_styles_and_themes.htm
 * Material Tools (Color) - https://material.io/tools/color
+* MATERIAL DESIGN - PALETTE GENERATOR: http://mcg.mbitson.com
 
 ## Icons:
  * https://material.io/tools/icons/?style=baseline
