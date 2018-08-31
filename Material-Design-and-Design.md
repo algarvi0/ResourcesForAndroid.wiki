@@ -4,10 +4,10 @@
 * Themes - https://developer.android.com/guide/topics/ui/look-and-feel/themes.html
 * https://medium.com/@multidots/glide-vs-picasso-930eed42b81d
 * Styles and Themes - https://www.tutorialspoint.com/android/android_styles_and_themes.htm
+* Material Tools (Color) - https://material.io/tools/color
 
-
-
-
+## Icons:
+ * https://material.io/tools/icons/?style=baseline
 ## BUTTON
 * How to make the corners of a button round? - https://stackoverflow.com/questions/6054562/how-to-make-the-corners-of-a-button-round
 
