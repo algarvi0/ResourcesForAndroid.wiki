@@ -6,6 +6,7 @@
 * Styles and Themes - https://www.tutorialspoint.com/android/android_styles_and_themes.htm
 * Material Tools (Color) - https://material.io/tools/color
 * MATERIAL DESIGN - PALETTE GENERATOR: http://mcg.mbitson.com
+* Sample APP - https://material.io/design/material-studies/owl.html#components
 
 ## Icons:
  * https://material.io/tools/icons/?style=baseline
